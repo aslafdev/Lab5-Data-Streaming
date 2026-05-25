@@ -1,0 +1,9 @@
+[project]
+name = "suu-kafka-5"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "confluent-kafka>=2.14.0",
+]
